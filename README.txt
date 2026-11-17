@@ -1,9 +1,3 @@
-Intention–Outcome Discrepancy-Driven Skill Discovery
+GEM v: Generalizable Skill Discovery through Action–Effect Mining for Agentic Robot Garment Manipulation
 
-Research project page with six archived garment-unfolding videos (32x).
-Open index.html locally, or publish the main branch root through GitHub Pages.
-
-Edit index.html for copy, style.css for design, app.js for playback behavior.
-No build step or external dependencies.
-
-Qualitative experiment videos; no quantitative evaluation is claimed.
+Project page. Published from the main branch root through GitHub Pages.
